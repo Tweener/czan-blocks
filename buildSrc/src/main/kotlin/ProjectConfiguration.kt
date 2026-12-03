@@ -20,7 +20,7 @@ object ProjectConfiguration {
             const val group = "io.github.tweener"
             const val artifactId = "czan-blocks"
             const val packageUrl = "https://github.com/Tweener/czan-blocks"
-            const val gitUrl = "github.com:Tweener/czan-blocks.git"
+            const val gitUrl = "github.com/Tweener/czan-blocks.git"
 
             object Developer {
                 const val id = "Tweener"
